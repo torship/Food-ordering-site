@@ -1,0 +1,225 @@
+/* Navbar Container */
+.navber {
+    width: 100%;
+    height: 75px;
+    background: linear-gradient(90deg, #ffbb00, #ff7e22);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 50px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    font-family: "Poppins", sans-serif;
+    transition: all 0.3s ease;
+  }
+  
+  /* Logo */
+  .logo {
+    height: 50px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+  }
+  
+  .logo:hover {
+    transform: scale(1.05);
+  }
+  
+  /* Navbar Menu */
+  .navber-menu {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+  }
+  
+  .navber-menu li {
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    color: #ffffff;
+    position: relative;
+    transition: color 0.3s ease;
+    padding: 5px 0;
+  }
+  
+  .navber-menu li:hover {
+    color: #000000;
+  }
+  
+  .navber-menu li::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    left: 0;
+    bottom: 0;
+    background: #ff3434;
+    transition: width 0.3s ease;
+  }
+  
+  .navber-menu li:hover::after,
+  .navber-menu li.active::after {
+    width: 100%;
+  }
+  
+  .navber-menu li.active {
+    color: #000000;
+  }
+  
+  /* Right Side */
+  .navber-right {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+  }
+  
+  /* Search & Basket Icons */
+  .navber-right img {
+    height: 24px;
+    cursor: pointer;
+    transition: transform 0.2s ease, filter 0.2s ease;
+  }
+  
+  .navber-right img:hover {
+    transform: scale(1.15);
+    filter: drop-shadow(0 2px 4px rgba(255, 99, 71, 0.5));
+  }
+  
+  /* Basket with Dot */
+  .navber-search-icon {
+    position: relative;
+  }
+  
+  .navber-search-icon img {
+    height: 26px;
+  }
+  
+  .navber-search-icon .dot {
+    width: 10px;
+    height: 10px;
+    background: #ff3434;
+    border-radius: 50%;
+    position: absolute;
+    top: -2px;
+    right: -2px;
+  }
+
+  /* Profile Section */
+  .navber-profile {
+    position: relative;
+    cursor: pointer;
+  }
+
+  .navber-profile > img {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: 2px solid #ffffff;
+    padding: 2px;
+    transition: all 0.3s ease;
+  }
+
+  .navber-profile:hover > img {
+    border-color: #ff3434;
+    transform: scale(1.05);
+  }
+
+  /* Dropdown Menu */
+  .nav-profile-dropdowwn {
+    position: absolute;
+    top: calc(100% + 10px);
+    right: 0;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.15);
+    padding: 10px;
+    width: 200px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: all 0.3s ease;
+  }
+
+  .navber-profile:hover .nav-profile-dropdowwn {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .nav-profile-dropdowwn li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .nav-profile-dropdowwn li:hover {
+    background: #fff5e9;
+  }
+
+  .nav-profile-dropdowwn li img {
+    width: 20px;
+    height: 20px;
+    opacity: 0.8;
+  }
+
+  .nav-profile-dropdowwn li p {
+    color: #333;
+    font-size: 14px;
+    font-weight: 500;
+  }
+
+  .nav-profile-dropdowwn hr {
+    margin: 8px 0;
+    border: none;
+    height: 1px;
+    background: #eee;
+  }
+
+  /* Sign In Button */
+  .navber-right button {
+    background: linear-gradient(90deg, #ffbb00, #ff7e22);
+    border: none;
+    outline: none;
+    padding: 10px 22px;
+    border-radius: 25px;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(255, 99, 71, 0.4);
+    transition: all 0.3s ease;
+  }
+  
+  .navber-right button:hover {
+    background: linear-gradient(90deg, #ff7e22, #ffbb00);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(255, 99, 71, 0.5);
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 900px) {
+    .navber {
+      padding: 0 25px;
+    }
+  
+    .navber-menu {
+      display: none;
+    }
+  }
+  
+  @media (max-width: 600px) {
+    .logo {
+      height: 40px;
+    }
+  
+    .navber-right button {
+      padding: 8px 16px;
+      font-size: 14px;
+    }
+  }
+  

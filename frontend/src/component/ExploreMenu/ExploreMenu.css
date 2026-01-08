@@ -1,0 +1,122 @@
+.explore-Menu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 50px 20px;
+  background: #fff;
+  text-align: center;
+}
+
+.explore-Menu h1 {
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #222;
+  position: relative;
+}
+
+.explore-Menu h1::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: #ff7b54;
+  margin: 12px auto 0;
+  border-radius: 2px;
+}
+
+.explore-menu-text {
+  max-width: 720px;
+  font-size: 16px;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 40px;
+}
+
+/* Horizontal Scroll Menu */
+.explore-menu-list {
+  display: flex;
+  gap: 25px;
+  overflow-x: auto;
+  padding: 15px 5px;
+  scrollbar-width: none; /* For Firefox */
+}
+
+.explore-menu-list::-webkit-scrollbar {
+  display: none; /* Hide scrollbar for Chrome/Safari */
+}
+
+.explore-menu-list-item {
+  min-width: 120px;
+  flex: 0 0 auto;
+  background:  #ff7b54;
+  border-radius: 18px;
+  padding: 15px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.explore-menu-list-item:hover {
+  background:#fa4545;
+  color: #fff;
+  transform: translateY(-6px);
+}
+
+.explore-menu-list-item img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 12px;
+  transition: transform 0.3s ease;
+}
+
+.explore-menu-list-item:hover img {
+  transform: scale(1.1);
+}
+
+.explore-menu-list-item p {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0;
+  color: inherit;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .explore-Menu h1 {
+    font-size: 26px;
+  }
+
+  .explore-menu-list-item {
+    min-width: 100px;
+    padding: 12px;
+  }
+
+  .explore-menu-list-item img {
+    width: 75px;
+    height: 75px;
+  }
+}
+
+
+
+
+/* Active menu card highlight */
+.explore-menu-list-item.active {
+  background: #fa4545;
+  color: #fff;
+  box-shadow: 0 8px 32px rgba(250, 69, 69, 0.18);
+  border: 2.5px solid #ffff00;
+  transform: translateY(-6px) scale(1.04);
+  z-index: 2;
+}
+
+.explore-menu-list-item.active p {
+  color: #fff700;
+  text-shadow: 0 2px 8px #fa4545cc;
+}
